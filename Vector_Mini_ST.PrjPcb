@@ -31,7 +31,7 @@ ReportSuppressedErrorsInMessages=0
 FSMCodingStyle=eFMSDropDownList_OneProcess
 FSMEncodingStyle=eFMSDropDownList_OneHot
 IsProjectConflictPreventionWarningsEnabled=0
-OutputPath=
+OutputPath=Project Outputs for Vector_Mini_ST
 LogFolderPath=
 ManagedProjectGUID=
 IncludeDesignInRelease=0
@@ -112,7 +112,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=GSEKTMXV
 
 [Document5]
 DocumentPath=D:\AD资料\MyADLib\Capacitor.PcbLib
@@ -146,7 +146,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=RPYXNTKX
 
 [Document7]
 DocumentPath=D:\AD资料\MyADLib\Connector.PcbLib
@@ -180,43 +180,9 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=PQUTCTUC
 
 [Document9]
-DocumentPath=D:\AD资料\MyADLib\Crystal oscillator.PcbLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document10]
-DocumentPath=D:\AD资料\MyADLib\Crystal oscillator.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document11]
 DocumentPath=D:\AD资料\MyADLib\Encoder.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -231,9 +197,9 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=TTXXLAFI
 
-[Document12]
+[Document10]
 DocumentPath=D:\AD资料\MyADLib\Inductor.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -250,7 +216,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document13]
+[Document11]
 DocumentPath=D:\AD资料\MyADLib\Inductor.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -265,9 +231,9 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=PZWKMIUZ
 
-[Document14]
+[Document12]
 DocumentPath=D:\AD资料\MyADLib\Interface.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -284,7 +250,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=IWCMVKSP
 
-[Document15]
+[Document13]
 DocumentPath=D:\AD资料\MyADLib\LED.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -301,7 +267,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=EERFTLSB
 
-[Document16]
+[Document14]
 DocumentPath=D:\AD资料\MyADLib\LED.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -318,7 +284,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=XHQYBXEG
 
-[Document17]
+[Document15]
 DocumentPath=D:\AD资料\MyADLib\LQFP.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -335,24 +301,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document18]
-DocumentPath=D:\AD资料\MyADLib\Power Regulate.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=NYIZWLLW
-
-[Document19]
+[Document16]
 DocumentPath=D:\AD资料\MyADLib\QFN.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -369,7 +318,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=EQWETAFX
 
-[Document20]
+[Document17]
 DocumentPath=D:\AD资料\MyADLib\Resistor.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -386,7 +335,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document21]
+[Document18]
 DocumentPath=D:\AD资料\MyADLib\Resistor.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -401,9 +350,9 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=KRECSLUZ
 
-[Document22]
+[Document19]
 DocumentPath=D:\AD资料\MyADLib\SOP.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -420,7 +369,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document23]
+[Document20]
 DocumentPath=D:\AD资料\MyADLib\SOT.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -437,24 +386,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document24]
-DocumentPath=D:\AD资料\MyADLib\ST MicroController.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=CFKAIJBX
-
-[Document25]
+[Document21]
 DocumentPath=D:\AD资料\MyADLib\Switch.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -471,24 +403,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[Document26]
-DocumentPath=D:\AD资料\MyADLib\TI C2000.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=GXPBAZVU
-
-[Document27]
+[Document22]
 DocumentPath=D:\AD资料\MyADLib\Switch.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -503,9 +418,9 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=EXDJALNB
 
-[Document28]
+[Document23]
 DocumentPath=D:\AD资料\MyADLib\Transistor.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -522,7 +437,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=KSGROHTC
 
-[Document29]
+[Document24]
 DocumentPath=D:\AD资料\MyADLib\Transistor.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -539,41 +454,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=RVRZQGRJ
 
-[Document30]
-DocumentPath=D:\AD资料\MyADLib\USB.PcbLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document31]
-DocumentPath=D:\AD资料\MyADLib\USB.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document32]
+[Document25]
 DocumentPath=D:\AD资料\MyADLib\VDFN.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -590,7 +471,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=HKICAXYT
 
-[Document33]
+[Document26]
 DocumentPath=D:\AD资料\MyADLib\TSSOP.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -607,9 +488,107 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=
 
-[GeneratedDocument1]
-DocumentPath=Project Outputs for Vector_Mini_ST\Design Rule Check - Vector_Mini_ST.html
+[Document27]
+DocumentPath=D:\AD资料\MyADLib\Crystal_Oscillator.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
 DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=SQUEZUTY
+
+[Document28]
+DocumentPath=D:\AD资料\MyADLib\Crystal_Oscillator.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=DXUWIGBO
+
+[Document29]
+DocumentPath=D:\AD资料\MyADLib\Diode.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=EDXNZQIB
+
+[Document30]
+DocumentPath=D:\AD资料\MyADLib\Driver.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=OVTGBRTR
+
+[Document31]
+DocumentPath=D:\AD资料\MyADLib\MCU_ST.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=CFKAIJBX
+
+[Document32]
+DocumentPath=D:\AD资料\MyADLib\Power_Regulator.SchLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=NYIZWLLW
 
 [Configuration1]
 Name=Sources
@@ -620,6 +599,45 @@ Variant=[No Variations]
 OutputJobsCount=0
 ContentTypeGUID=CB6F2064-E317-11DF-B822-12313F0024A2
 ConfigurationType=Source
+
+[Generic_SmartPDF]
+AutoOpenFile=0
+AutoOpenOutJob=-1
+
+[Generic_SmartPDFSettings]
+ProjectMode=-1
+ZoomPrecision=50
+AddNetsInformation=-1
+AddNetPins=-1
+AddNetNetLabels=-1
+AddNetPorts=-1
+ShowComponentParameters=-1
+GlobalBookmarks=0
+ExportBOM=0
+TemplateFilename=
+TemplateStoreRelative=-1
+PCB_PrintColor=1
+SCH_PrintColor=0
+PrintQuality=-4
+SCH_ShowNoErc=-1
+SCH_ShowParameter=-1
+SCH_ShowProbes=-1
+SCH_ShowBlankets=-1
+SCH_NoERCSymbolsToShow="Thin Cross","Thick Cross","Small Cross",Checkbox,Triangle
+SCH_ShowNote=-1
+SCH_ShowNoteCollapsed=-1
+SCH_ExpandLogicalToPhysical=0
+SCH_VariantName=[No Variations]
+SCH_ExpandComponentDesignators=-1
+SCH_ExpandNetlabels=0
+SCH_ExpandPorts=0
+SCH_ExpandSheetNumber=0
+SCH_ExpandDocumentNumber=0
+SCH_HasExpandLogicalToPhysicalSheets=-1
+SaveSettingsToOutJob=0
+
+[Generic_EDE]
+OutputDir=Project Outputs for Vector_Mini_ST
 
 [OutputGroup1]
 Name=Netlist Outputs
@@ -824,7 +842,7 @@ OutputDefault2=0
 Configuration2_Name1=ForceUpdateSettings
 Configuration2_Item1=False
 Configuration2_Name2=OutputConfigurationParameter1
-Configuration2_Item2=Record=PickPlaceView|Units=Imperial|GenerateCSVFormat=True|GenerateTextFormat=False|ShowUnits=False|Separator=.|ExcludeFilterParam=False|IncludeVariations=False|IncludeStandardNoBOM=True|Filter= |FilterActive=False|YFlip=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:4|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:5|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:7|Column#9=Name:Description,Fixed:True,Metric:False,Visible:True,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|Column#17=Name:Mounting Style,Fixed:False,Metric:False,Visible:False,Sort:None,Position:42|Column#18=Name:Output Polarity,Fixed:False,Metric:False,Visible:False,Sort:None,Position:53|Column#19=Name:Mounting Sytle,Fixed:False,Metric:False,Visible:False,Sort:None,Position:43|Column#20=Name:JLCPCB Part Class,Fixed:False,Metric:False,Visible:False,Sort:None,Position:36|Column#21=Name:Supplier Footprint,Fixed:False,Metric:False,Visible:False,Sort:None,Position:68|Column#22=Name:Check_prices,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20|Column#23=Name:Group ID,Fixed:False,Metric:False,Visible:False,Sort:None,Position:35|Column#24=Name:Supplier Part,Fixed:False,Metric:False,Visible:False,Sort:None,Position:69|Column#25=Name:Diode Configuration,Fixed:False,Metric:False,Visible:False,Sort:None,Position:27|Column#26=Name:Output Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:55|Column#27=Name:SnapEDA_Link,Fixed:False,Metric:False,Visible:False,Sort:None,Position:65|Column#28=Name:Peak Wavelength,Fixed:False,Metric:False,Visible:False,Sort:None,Position:57|Column#29=Name:Connector Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:21|Column#30=Name:MP,Fixed:False,Metric:False,Visible:False,Sort:None,Position:44|Column#31=Name:Standard,Fixed:False,Metric:False,Visible:False,Sort:None,Position:66|Column#32=Name:Datasheet,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25|Column#33=Name:Supplier,Fixed:False,Metric:False,Visible:False,Sort:None,Position:67|Column#34=Name:Noise,Fixed:False,Metric:False,Visible:False,Sort:None,Position:46|Column#35=Name:Power Supply Rejection Ratio (PSRR),Fixed:False,Metric:False,Visible:False,Sort:None,Position:59|Column#36=Name:Rotation Angle,Fixed:False,Metric:False,Visible:False,Sort:None,Position:64|Column#37=Name:Gender,Fixed:False,Metric:False,Visible:False,Sort:None,Position:34|Column#38=Name:Dropout Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:29|Column#39=Name:Symbol,Fixed:False,Metric:False,Visible:False,Sort:None,Position:71|Column#40=Name:Number of Outputs,Fixed:False,Metric:False,Visible:False,Sort:None,Position:48|Column#41=Name:LCSC Part Name,Fixed:False,Metric:False,Visible:False,Sort:None,Position:37|Column#42=Name:Availability,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17|Column#43=Name:Number of Ports,Fixed:False,Metric:False,Visible:False,Sort:None,Position:49|Column#44=Name:Reuse Block,Fixed:False,Metric:False,Visible:False,Sort:None,Position:62|Column#45=Name:Name,Fixed:False,Metric:False,Visible:False,Sort:None,Position:45|Column#46=Name:Add into BOM,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16|Column#47=Name:Channel ID,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19|Column#48=Name:Device,Fixed:False,Metric:False,Visible:False,Sort:None,Position:26|Column#49=Name:Viewing Angle,Fixed:False,Metric:False,Visible:False,Sort:None,Position:74|Column#50=Name:Manufacturer Part,Fixed:False,Metric:False,Visible:False,Sort:None,Position:39|Column#51=Name:Convert to PCB,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22|Column#52=Name:Forward Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:32|Column#53=Name:Number of Contacts,Fixed:False,Metric:False,Visible:False,Sort:None,Position:47|Column#54=Name:Manufacturer,Fixed:False,Metric:False,Visible:False,Sort:None,Position:38|Column#55=Name:MF,Fixed:False,Metric:False,Visible:False,Sort:None,Position:41|Column#56=Name:type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:72|Column#57=Name:Maximum Input Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:40|Column#58=Name:Supply Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:70|Column#59=Name:Forward Voltage (Vf@If),Fixed:False,Metric:False,Visible:False,Sort:None,Position:33|Column#60=Name:Data Rate,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24|Column#61=Name:Emitted Color,Fixed:False,Metric:False,Visible:False,Sort:None,Position:30|Column#62=Name:Power Dissipation,Fixed:False,Metric:False,Visible:False,Sort:None,Position:58|Column#63=Name:Current Rating - Power (Max),Fixed:False,Metric:False,Visible:False,Sort:None,Position:23|Column#64=Name:Reverse Voltage (Vr),Fixed:False,Metric:False,Visible:False,Sort:None,Position:63|Column#65=Name:Output Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:54|Column#66=Name:Package,Fixed:False,Metric:False,Visible:False,Sort:None,Position:56|Column#67=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:73|Column#68=Name:Output Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:52|Column#69=Name:Quiescent Current (Ground Current),Fixed:False,Metric:False,Visible:False,Sort:None,Position:61|Column#70=Name:Average Rectified Current (Io),Fixed:False,Metric:False,Visible:False,Sort:None,Position:18|Column#71=Name:Feature,Fixed:False,Metric:False,Visible:False,Sort:None,Position:31|Column#72=Name:Dominant Wavelength,Fixed:False,Metric:False,Visible:False,Sort:None,Position:28|Column#73=Name:Price,Fixed:False,Metric:False,Visible:False,Sort:None,Position:60|Column#74=Name:Operating Temperature Range,Fixed:False,Metric:False,Visible:False,Sort:None,Position:51|Column#75=Name:Operating Temperature,Fixed:False,Metric:False,Visible:False,Sort:None,Position:50|DocumentPath=E:\Vector_Mini\Vector_Mini_Hardware\Vector_Mini_ST_Hardware\Vector_Mini_ST.PcbDoc
+Configuration2_Item2=Record=PickPlaceView|Units=Imperial|GenerateCSVFormat=True|GenerateTextFormat=True|ShowUnits=False|Separator=.|ExcludeFilterParam=False|IncludeVariations=False|IncludeStandardNoBOM=True|Filter= |FilterActive=False|YFlip=False|Column#1=Name:Designator,Fixed:True,Metric:False,Visible:True,Sort:None,Position:0|Column#2=Name:Comment,Fixed:True,Metric:False,Visible:True,Sort:None,Position:1|Column#3=Name:Layer,Fixed:True,Metric:False,Visible:True,Sort:None,Position:2|Column#4=Name:Footprint,Fixed:True,Metric:False,Visible:True,Sort:None,Position:3|Column#5=Name:Footprint Description,Fixed:True,Metric:False,Visible:False,Sort:None,Position:4|Column#6=Name:Center-X,Fixed:True,Metric:True,Visible:True,Sort:None,Position:5|Column#7=Name:Center-Y,Fixed:True,Metric:True,Visible:True,Sort:None,Position:6|Column#8=Name:Rotation,Fixed:True,Metric:False,Visible:True,Sort:None,Position:7|Column#9=Name:Description,Fixed:True,Metric:False,Visible:True,Sort:None,Position:8|Column#10=Name:ComponentKind,Fixed:True,Metric:False,Visible:False,Sort:None,Position:9|Column#11=Name:Height,Fixed:True,Metric:True,Visible:False,Sort:None,Position:10|Column#12=Name:Ref-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:11|Column#13=Name:Ref-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:12|Column#14=Name:Pad-X,Fixed:True,Metric:True,Visible:False,Sort:None,Position:13|Column#15=Name:Pad-Y,Fixed:True,Metric:True,Visible:False,Sort:None,Position:14|Column#16=Name:Variation,Fixed:True,Metric:False,Visible:False,Sort:None,Position:15|Column#17=Name:Output Polarity,Fixed:False,Metric:False,Visible:False,Sort:None,Position:45|Column#18=Name:Mounting Sytle,Fixed:False,Metric:False,Visible:False,Sort:None,Position:38|Column#19=Name:JLCPCB Part Class,Fixed:False,Metric:False,Visible:False,Sort:None,Position:32|Column#20=Name:Supplier Footprint,Fixed:False,Metric:False,Visible:False,Sort:None,Position:59|Column#21=Name:Check_prices,Fixed:False,Metric:False,Visible:False,Sort:None,Position:20|Column#22=Name:Group ID,Fixed:False,Metric:False,Visible:False,Sort:None,Position:31|Column#23=Name:Supplier Part,Fixed:False,Metric:False,Visible:False,Sort:None,Position:60|Column#24=Name:Diode Configuration,Fixed:False,Metric:False,Visible:False,Sort:None,Position:24|Column#25=Name:Output Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:47|Column#26=Name:SnapEDA_Link,Fixed:False,Metric:False,Visible:False,Sort:None,Position:57|Column#27=Name:Peak Wavelength,Fixed:False,Metric:False,Visible:False,Sort:None,Position:49|Column#28=Name:MP,Fixed:False,Metric:False,Visible:False,Sort:None,Position:39|Column#29=Name:Datasheet,Fixed:False,Metric:False,Visible:False,Sort:None,Position:22|Column#30=Name:Supplier,Fixed:False,Metric:False,Visible:False,Sort:None,Position:58|Column#31=Name:Noise,Fixed:False,Metric:False,Visible:False,Sort:None,Position:41|Column#32=Name:Power Supply Rejection Ratio (PSRR),Fixed:False,Metric:False,Visible:False,Sort:None,Position:51|Column#33=Name:Rotation Angle,Fixed:False,Metric:False,Visible:False,Sort:None,Position:56|Column#34=Name:Dropout Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:26|Column#35=Name:Symbol,Fixed:False,Metric:False,Visible:False,Sort:None,Position:61|Column#36=Name:Number of Outputs,Fixed:False,Metric:False,Visible:False,Sort:None,Position:42|Column#37=Name:LCSC Part Name,Fixed:False,Metric:False,Visible:False,Sort:None,Position:33|Column#38=Name:Availability,Fixed:False,Metric:False,Visible:False,Sort:None,Position:17|Column#39=Name:Reuse Block,Fixed:False,Metric:False,Visible:False,Sort:None,Position:54|Column#40=Name:Name,Fixed:False,Metric:False,Visible:False,Sort:None,Position:40|Column#41=Name:Add into BOM,Fixed:False,Metric:False,Visible:False,Sort:None,Position:16|Column#42=Name:Channel ID,Fixed:False,Metric:False,Visible:False,Sort:None,Position:19|Column#43=Name:Device,Fixed:False,Metric:False,Visible:False,Sort:None,Position:23|Column#44=Name:Viewing Angle,Fixed:False,Metric:False,Visible:False,Sort:None,Position:63|Column#45=Name:Manufacturer Part,Fixed:False,Metric:False,Visible:False,Sort:None,Position:35|Column#46=Name:Convert to PCB,Fixed:False,Metric:False,Visible:False,Sort:None,Position:21|Column#47=Name:Forward Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:29|Column#48=Name:Manufacturer,Fixed:False,Metric:False,Visible:False,Sort:None,Position:34|Column#49=Name:MF,Fixed:False,Metric:False,Visible:False,Sort:None,Position:37|Column#50=Name:Maximum Input Voltage,Fixed:False,Metric:False,Visible:False,Sort:None,Position:36|Column#51=Name:Forward Voltage (Vf@If),Fixed:False,Metric:False,Visible:False,Sort:None,Position:30|Column#52=Name:Emitted Color,Fixed:False,Metric:False,Visible:False,Sort:None,Position:27|Column#53=Name:Power Dissipation,Fixed:False,Metric:False,Visible:False,Sort:None,Position:50|Column#54=Name:Reverse Voltage (Vr),Fixed:False,Metric:False,Visible:False,Sort:None,Position:55|Column#55=Name:Output Type,Fixed:False,Metric:False,Visible:False,Sort:None,Position:46|Column#56=Name:Package,Fixed:False,Metric:False,Visible:False,Sort:None,Position:48|Column#57=Name:Value,Fixed:False,Metric:False,Visible:False,Sort:None,Position:62|Column#58=Name:Output Current,Fixed:False,Metric:False,Visible:False,Sort:None,Position:44|Column#59=Name:Quiescent Current (Ground Current),Fixed:False,Metric:False,Visible:False,Sort:None,Position:53|Column#60=Name:Average Rectified Current (Io),Fixed:False,Metric:False,Visible:False,Sort:None,Position:18|Column#61=Name:Feature,Fixed:False,Metric:False,Visible:False,Sort:None,Position:28|Column#62=Name:Dominant Wavelength,Fixed:False,Metric:False,Visible:False,Sort:None,Position:25|Column#63=Name:Price,Fixed:False,Metric:False,Visible:False,Sort:None,Position:52|Column#64=Name:Operating Temperature,Fixed:False,Metric:False,Visible:False,Sort:None,Position:43|DocumentPath=E:\Vector_Mini\Vector_Mini_Hardware\Vector_Mini_ST_Hardware\Vector_Mini_ST.PcbDoc
 OutputType3=Test Points For Assembly
 OutputName3=Test Point Report
 OutputDocumentPath3=
@@ -833,7 +851,7 @@ OutputDefault3=0
 Configuration3_Name1=ForceUpdateSettings
 Configuration3_Item1=False
 Configuration3_Name2=OutputConfigurationParameter1
-Configuration3_Item2=AssyAdjacencyDistance=250000|AssyGenerateCSVFormat=True|AssyGenerateIPCFormat=True|AssyGenerateSpreadSheetFormat=False|AssyGenerateTextFormat=False|AssyMergeNetTieNets=False|AssyOriginPosition=Relative|AssyOutlineLayer=56|AssyOutputAdjancencies=False|AssyOutputBoardOutline=False|AssyOutputTraces=False|AssyReportBottomLayerTestpoints=True|AssyReportTopLayerTestpoints=True|AssyUnits=Imperial|Record=TestPointView|DocumentPath=E:\Vector_Mini\Vector_Mini_Hardware\Vector_Mini_ST_Hardware\Vector_Mini_ST.PcbDoc
+Configuration3_Item2=AssyAdjacencyDistance=250000|AssyGenerateCSVFormat=True|AssyGenerateIPCFormat=True|AssyGenerateSpreadSheetFormat=False|AssyGenerateTextFormat=True|AssyMergeNetTieNets=False|AssyOriginPosition=Relative|AssyOutlineLayer=56|AssyOutputAdjancencies=False|AssyOutputBoardOutline=False|AssyOutputTraces=False|AssyReportBottomLayerTestpoints=True|AssyReportTopLayerTestpoints=True|AssyUnits=Imperial|Record=TestPointView|DocumentPath=E:\Vector_Mini\Vector_Mini_Hardware\Vector_Mini_ST_Hardware\Vector_Mini_ST.PcbDoc
 
 [OutputGroup5]
 Name=Fabrication Outputs
