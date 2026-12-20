@@ -1,6 +1,8 @@
-<img src="./images/logo.png" alt="Vector" width="480" />
+<p align="center">
+  <img src="./images/logo.png" alt="Vector Mini" width="600" />
+</p>
 
-# Vector Mini ST 电机驱动器
+
 
 Vector Mini ST 是一款面向轮毂电机、关节电机等永磁同步电机的矢量控制（FOC）驱动器。**50 mm × 50 mm** 的四层 PCB 集成了三相逆变桥、三路相电流采样和绝对式磁编码器。驱动板可以直接装在电机轴端，也可以通过 SPI 连接独立的编码器板。
 
